@@ -5,7 +5,7 @@ This wiki contains supplemental information about the SolidEdge.Community.AddIn 
 
 # NuGet Package
 * [Installing NuGet Package](https://github.com/SolidEdgeCommunity/SolidEdge.Community.AddIn/wiki/Installing-NuGet-Package)
-* [Package Manager Console Powershell Reference](https://github.com/SolidEdgeCommunity/SolidEdge.Community/wiki/Package-Manager-Console-Powershell-Reference)
+* [Package Manager Console Powershell Reference](https://github.com/SolidEdgeCommunity/SolidEdge.Community.AddIn/wiki/Package-Manager-Console-Powershell-Reference)
 * [Using Extension Methods](https://github.com/SolidEdgeCommunity/SolidEdge.Community.AddIn/wiki/Using-Extension-Methods)
 
 # Solid Edge AddIns
